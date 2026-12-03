@@ -291,6 +291,6 @@ resource "databricks_grants" "this" {
 
   grant {
     principal  = var.grant_principal_name
-    privileges = ["CREATE_EXTERNAL_TABLE", "READ_FILES"]
+    privileges = ["CREATE_EXTERNAL_TABLE", "READ_FILES", "WRITE_FILES"]
   }
 }
